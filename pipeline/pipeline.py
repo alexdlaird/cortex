@@ -1,6 +1,6 @@
 __copyright__ = "Copyright (c) 2026 Alex Laird"
 __license__ = "MIT"
-__muppets__ = 42
+__muppets__ = "no strings attached"
 
 import json
 import re
